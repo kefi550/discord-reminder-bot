@@ -1,0 +1,22 @@
+[project]
+name = "discord-reminder-bot"
+version = "0"  # releases are git tags
+description = "A small self-hosted Discord bot that posts one-time and recurring reminders"
+readme = "README.md"
+license = "MIT"
+requires-python = "==3.13.*"
+dependencies = [
+    "apscheduler>=3.11.4,<4",
+    "py-cord>=2.8.1",
+    "pymysql[rsa]>=1.2.4",
+    "python-dotenv>=1.2.5",
+    "pytz>=2026.6",
+    "sqlalchemy>=2.1.10",
+    "tzdata>=2026.6",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
+
+[tool.uv]
+package = false
